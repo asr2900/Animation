@@ -1,0 +1,28 @@
+{
+  "project_name": "garasi_cel_shaded",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 24,
+  "render_engine": "BLENDER_EEVEE_NEXT",
+  "shots": [
+    {
+      "id": "shot_01",
+      "scene_file": "assets/scenes/shot_01_ots.blend",
+      "frame_start": 1,
+      "frame_end": 72,
+      "output_dir": "output/frames/shot_01"
+    },
+    {
+      "id": "shot_02",
+      "scene_file": "assets/scenes/shot_02_closeup.blend",
+      "frame_start": 1,
+      "frame_end": 48,
+      "output_dir": "output/frames/shot_02"
+    }
+  ],
+  "audio_file": "assets/audio/dialogue.wav",
+  "subtitle_file": "assets/audio/subtitles.ass",
+  "final_output": "output/final_video.mp4"
+}
