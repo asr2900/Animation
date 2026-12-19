@@ -1,0 +1,37 @@
+{
+  "character_id": "dude",
+  "name": "DUDE",
+  "reference_sheet": "assets/characters/dude_ref_sheet.jpg",
+  "style": "cel-shaded_2d_3d_hybrid",
+  "features": {
+    "hair": "dark brown, shoulder-length, messy bangs",
+    "accessories": [
+      "over-ear headphones (muted brown/beige)",
+      "crossbody grey pouch bag",
+      "yellow hoodie tied around waist"
+    ],
+    "outfit": {
+      "top": "red short-sleeve t-shirt over white long-sleeve undershirt",
+      "bottom": "blue athletic shorts with white side stripes",
+      "footwear": "red high-top sneakers with white laces and socks"
+    },
+    "weapon": {
+      "type": "gear-topped staff",
+      "details": "golden gear head, dark brown wooden shaft with wrapped grip"
+    }
+  },
+  "color_palette": [
+    "#D93829",
+    "#F2C12E",
+    "#2B6CB0",
+    "#4A3525",
+    "#C89D54",
+    "#F3B692"
+  ],
+  "expressions": [
+    "neutral_determined",
+    "angry_frown",
+    "happy_laughing",
+    "shocked_surprised"
+  ]
+}
