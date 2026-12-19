@@ -6,6 +6,14 @@
   },
   "fps": 24,
   "render_engine": "BLENDER_EEVEE_NEXT",
+  "characters": [
+    {
+      "id": "dude",
+      "metadata": "assets/characters/character_dude.json",
+      "reference_sheet": "assets/characters/dude_ref_sheet.jpg",
+      "blend_file": "assets/characters/dude.blend"
+    }
+  ],
   "shots": [
     {
       "id": "shot_01",
